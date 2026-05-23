@@ -1,0 +1,33 @@
+# ==============================================================================
+# Gitignore for Persistent, Fast Emacs Configuration (~/.config/emacs/)
+# ==============================================================================
+
+# 1. Ignore all built-in and package manager auto-generated files
+/elpa/
+/straight/
+/quelpa/
+.eglot-history
+
+# 2. Ignore runtime caches and customization files
+# (Emacs will automatically recreate these on any machine)
+/auto-save-list/
+/transient/
+/games/
+shortcut-targets.el
+places
+bookmarks
+
+# 3. Ignore your specific persistent history caches 
+# (You don't want your search history or undo trees synced across different machines)
+/undo/
+/savehist
+/projectile.cache
+/projectile-bookmarks.eld
+
+# 4. Ignore temporary and backup files generated during live editing
+*~
+\#*\#
+.\#*
+
+# 5. Ignore native compiled files (Emacs speeds up execution by compiling Elisp to .elc)
+*.elc
