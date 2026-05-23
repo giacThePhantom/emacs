@@ -31,3 +31,9 @@ bookmarks
 
 # 5. Ignore native compiled files (Emacs speeds up execution by compiling Elisp to .elc)
 *.elc
+# 6. Ignore native compilation binary artifacts (Critical for Emacs 29+)
+/eln-cache/
+
+# 7. Ignore dynamic run-state trackers
+/recentf
+/tramp
