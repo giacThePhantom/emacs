@@ -15,6 +15,10 @@
 (require 'init-project)
 (require 'init-org)
 (require 'init-git)
+;; Local paths for mu/mu4e and OAuth2
+(setenv "PATH" (concat (getenv "PATH") ":/home/giacomo/.local/bin"))
+(setenv "SASL_PATH" (expand-file-name ".local/lib/sasl2" (getenv "HOME")))
+(require 'init-mail)
 
 ;; Basic UI
 (setq inhibit-startup-message t)
