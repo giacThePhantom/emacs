@@ -17,7 +17,7 @@ shortcut-targets.el
 places
 bookmarks
 
-# 3. Ignore your specific persistent history caches 
+# 3. Ignore your specific persistent history caches
 # (You don't want your search history or undo trees synced across different machines)
 /undo/
 /savehist
@@ -37,3 +37,4 @@ bookmarks
 # 7. Ignore dynamic run-state trackers
 /recentf
 /tramp
+/tree-sitter
